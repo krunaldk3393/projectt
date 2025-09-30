@@ -20,9 +20,9 @@ Here are a few highlights of my work:
 - **NLP Sentiment Analysis**: Analyzed social media sentiment using transformers and LSTM models.
 
 ## 📫 Contact Me
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- Email: your.email@example.com
-- GitHub: [github.com/your-github](https://github.com/your-github)
+- LinkedIn: [krunal patel](www.linkedin.com/in/krunal-patel-798465367)
+- Email: patelkrunal2025.utran@gmail.com
+- GitHub: [Krunal Patel](https://github.com/krunaldk3393)
 
 ---
 
